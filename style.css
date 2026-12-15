@@ -1,0 +1,98 @@
+/* 1. Konsepsyon jeneral paj la */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  }
+
+/* 2. Kò paj la */
+body {
+background-color: #151515;
+font-family: Arial, sans-serif;
+
+display: flex;
+justify-content: center;
+align-items: center;
+
+min-height: 100vh;
+
+}
+
+/* 3. Kontenè kalkilatris la */
+.calculator {
+background-color: #252525;
+width: 320px;
+padding: 20px;
+border-radius: 20px;
+}
+
+/* 4. Ekran kalkilatris la */
+.display {
+margin-bottom: 20px;
+}
+
+#result {
+width: 100%;
+height: 80px;
+
+background-color: #111;
+color: white;
+
+border: none;
+border-radius: 10px;
+
+font-size: 35px;
+text-align: right;
+
+padding: 10px;
+
+}
+
+/* 5. Òganizasyon bouton yo */
+.buttons {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 10px;
+}
+
+/* 6. Konsepsyon bouton yo */
+button {
+height: 60px;
+
+border: none;
+border-radius: 12px;
+
+background-color: #444;
+color: white;
+
+font-size: 22px;
+cursor: pointer;
+
+}
+
+/* 7. Efè lè moun peze bouton */
+button:active {
+transform: scale(0.95);
+}
+
+/* 8. Bouton operasyon yo */
+.operator {
+background-color: #e68a00;
+}
+
+/* 9. Bouton AC */
+.clear {
+background-color: #c0392b;
+}
+
+/* 10. Bouton DEL */
+.delete {
+background-color: #777;
+}
+
+/* 11. Bouton egal */
+.equal {
+background-color: #168c55;
+grid-column: span 2;
+}
