@@ -1,4 +1,4 @@
-const CACHE_NAME = "spharz-calculator-v2";
+const CACHE_NAME = "spharz-calculator-v3";
 
 const FILES_TO_CACHE = [
     "./",
